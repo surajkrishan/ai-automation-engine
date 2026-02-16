@@ -1,0 +1,36 @@
+{
+  "name": "ai-automation-engine",
+  "version": "1.0.0",
+  "description": "AI-assisted browser automation engine with self-healing capabilities",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "example": "ts-node examples/basic-example.ts",
+    "example:advanced": "ts-node examples/advanced-example.ts",
+    "test": "echo 'Tests placeholder'",
+    "clean": "rm -rf dist output logs"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "ai",
+    "playwright",
+    "self-healing",
+    "browser-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
